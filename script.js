@@ -42,7 +42,7 @@ console.log(checkEligibility(16, true));
 console.log(checkEligibility(23, false));
 
 // Task 4 Refactoring for Reusability
-function reCalculateTotalCost(price, quantity, taxRate, discount) {
+function reCalculateTotalCost(price, quantity, taxRate, discount = 0) {
   if (
     Number.isFinite(price) ||
     Number.isFinite(quantity) ||
@@ -53,6 +53,7 @@ function reCalculateTotalCost(price, quantity, taxRate, discount) {
   }
   let totalCost = price * quantity - (1 + discount) * (1 + taxRate);
   return totalCost;
+  // Calculating discounts as percentages
 }
 console.log(reCalculateTotalCost(69, 3, 0.04, 0));
 console.log(reCalculateTotalCost(69, 3, 0.04, 0.25));
