@@ -10,3 +10,15 @@
 
     console.log(formatFullName("danny", "devito"));
     console.log(formatFullName("", "devito"));
+
+// Task 2 Math operations with multipl parameters
+    function calculateTotalCost (price, quantity, taxRate) {
+        if (Number.isNaN(price) || Number.isNaN(quantity) || Number.isNaN(taxRate)) {
+            return "Invalid Input"}
+        let totalCost = (price * quantity) * (1 + taxRate);
+        return totalCost;
+}
+    console.log(calculateTotalCost(69, 3, .04));
+
+// Task 3 Functions with Conditional Logic
+    
