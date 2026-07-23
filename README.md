@@ -1,4 +1,4 @@
-This my my first time doing a readme on my on.
+This my my first time doing a readme on my own.
 this is for LAB 4.1
 
 Scenario
